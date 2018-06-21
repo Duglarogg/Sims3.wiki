@@ -2,6 +2,8 @@
 
 This mod affects several aspects about aliens, alien abductions, and alien-induced pregnancies that were originally introduced in the Seasons expansion pack.  Below will be explanations about how the mod changes the game and details what each option does in the mod.
 
+This mod is made to be compatible with the NRaas suite of mods.
+
 ## Alien Generation
 
 **General**
